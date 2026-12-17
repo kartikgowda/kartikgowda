@@ -1,9 +1,8 @@
 # Hello there, I'm Kartik 👋
 
-## I'm a Recent Graduate 🎓 and Full Stack Developer 👨‍💻
+## I'm a Full Stack Developer 👨‍💻
 
 - 🛟 I’m currently learning REACT & REACT NATIVE.
-- ⛳ Goal (2023): Creating an application for Tenants.
 - 🃏 Hobbies: Home-Chef, Reading Books, Playing Video Games, Learning new Languages(French[atm]) & Working Out.
 
 ### Connect with me
